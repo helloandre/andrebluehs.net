@@ -1,20 +1,20 @@
 {
-  "name": "andre-blue",
-  "type": "module",
-  "version": "0.0.1",
-  "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "astro": "astro",
-    "deploy": "astro build && wrangler deploy"
-  },
-  "dependencies": {
-    "@astrojs/rss": "^4.0.18",
-    "@astrojs/sitemap": "^3.7.2",
-    "astro": "^6.1.8",
-    "modern-normalize": "^3.0.1"
-  },
-  "devDependencies": {
-    "wrangler": "^4.84.1"
-  }
+	"name": "andre-blue",
+	"type": "module",
+	"version": "0.0.1",
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build",
+		"astro": "astro",
+		"deploy": "astro build && wrangler deploy"
+	},
+	"dependencies": {
+		"@astrojs/rss": "^4.0.18",
+		"@astrojs/sitemap": "^3.7.2",
+		"astro": "^7.4.14",
+		"modern-normalize": "^3.0.1"
+	},
+	"devDependencies": {
+		"wrangler": "^4.171.1"
+	}
 }
